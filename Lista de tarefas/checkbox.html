@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checklist.css">
+    <title>Minha Lista de Tarefas</title>
+</head>
+<body>
+
+    <h2>📋 Lista de Tarefas</h2>
+
+    <!-- Interface de Cadastro -->
+    <div    class="cabeçalho">
+        <input type="text" id="inputDescricao" placeholder="Digite a descrição da tarefa...">
+        <button onclick="adicionarTarefa()" id="botão">Adicionar</button>
+        
+        <!-- Container onde as tarefas aparecerão -->
+        <div id="listaTarefas"></div>
+    </div>
+
+
+    <script src="checklist.js"  ></script>
+</body>
+</html>
